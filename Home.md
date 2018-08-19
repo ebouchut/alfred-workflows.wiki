@@ -12,3 +12,5 @@ Type either `input/⮐` or `output/⮐` lists the audio device(s) available, the
 * [GitHub Workflow for Alfred 3](https://github.com/gharlan/alfred-github-workflow)  **Search through GitHub**  
 Type `gh github_username_here/` to list the repositories of a given user, next choose a repository then press `⮐` to open it in the browser. You have many other variants available to view issues, pull requests, wiki, branches, files.
 [Read more...](https://github.com/gharlan/alfred-github-workflow#repo-commands)
+* [Movie-and-TV-Show-Search-Alfred-Workflow](https://github.com/tmcknight/Movie-and-TV-Show-Search-Alfred-Workflow) **Search for a movie (or TV show) and get a few ratings**  
+Type either `movie title⮐` or `tv title⮐` to list the movies/series with this tile, choose the one you are interested in to get its ratings on IMDB, Roten Tomato, and Metacritic, a link view the trailer on YouTube if it is available along with the name of the director, actors and writer.
