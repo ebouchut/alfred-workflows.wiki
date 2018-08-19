@@ -15,7 +15,9 @@ Type `gh github_username_here/` to list the repositories of a given user,
 next choose a repository then press `⮐` to open it in the browser.  
 Many other variants are available to view issues, pull requests, wiki, branches, files, and [many more...](https://github.com/gharlan/alfred-github-workflow#repo-commands)
 * [Movie-and-TV-Show-Search-Alfred-Workflow](https://github.com/tmcknight/Movie-and-TV-Show-Search-Alfred-Workflow) **Search for a movie (or TV show) and get a few ratings**  
-Type either `movie title⮐` or `tv title⮐` to list the movies/series with this tile,  
+Type either `movie title⮐` or `tv title⮐` to list the movies/series with this title,  
 choose the one you are interested in to get its ratings on IMDB, Roten Tomato, and Metacritic,  
 a link view the trailer on YouTube if it is available  
 along with the name of the director, actors, and writer.
+* [Search Opera Bookmarks](http://www.packal.org/workflow/search-opera-bookmarks)
+* [alfred-pinboard](https://github.com/jmjeong/alfred-extension/tree/master/alfred-pinboard)  **Search [Pinboard](https://pinboard.in) for bookmarks**
