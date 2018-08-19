@@ -9,7 +9,7 @@ Type `btdev⮐` to display to list the Bluetooth devices available, then choose 
 I find it very useful to pair my Airpods and other Bluetooth headphones.
 * [Alfred-Audio-Device](https://github.com/mikegrb/Alfred-Audio-Device)  
 **Change the input/output audio device**  
-Type either `input/⮐` or `output/⮐` lists the audio device(s) available,  
+Type either `input/⮐` or `output/⮐` to list the audio device(s) available,  
 then select the audio device to use in the list.  
 [Read more..](http://michael.thegrebs.com/2013/01/18/alfred2-audio-device/)
 * [GitHub Workflow for Alfred 3](https://github.com/gharlan/alfred-github-workflow)  
