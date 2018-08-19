@@ -1,5 +1,5 @@
-Welcome to the alfred-workflows Wiki
-====================================
+alfred-workflows Wiki
+=====================
 
 Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
 
