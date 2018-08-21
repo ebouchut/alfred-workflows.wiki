@@ -1,5 +1,5 @@
-List of Alfred Workflows I'm using
-==================================
+My favorite Alfred Workflows
+=============================
 
 Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
 
