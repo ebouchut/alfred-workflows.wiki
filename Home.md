@@ -6,9 +6,9 @@ Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [
 alfred-switch-bluetooth
 -----------------------
 
+**Switch a Bluetooth device**  
 [Download](https://github.com/uchida/alfred-switch-bluetooth)  
 I find this one very useful to pair my Airpods and other Bluetooth headphones.  
-**Switch a Bluetooth device**  
 Type `btdev⮐` to display to list the Bluetooth devices available, then choose the one to pair/unpair.  
 
 Alfred-Audio-Device
@@ -24,8 +24,8 @@ then select the audio device to use in the list.
 GitHub Workflow for Alfred 3
 ----------------------------
 
-[Download](https://github.com/gharlan/alfred-github-workflow)  
 **Search through GitHub**  
+[Download](https://github.com/gharlan/alfred-github-workflow)  
 
 Type `gh github_username_here/` to list the repositories of a given user,  
 next choose a repository then press `⮐` to open it in the browser.  
