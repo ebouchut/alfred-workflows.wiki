@@ -1,5 +1,5 @@
-alfred-workflows Wiki
-=====================
+List of Alfred Workflows I'm using
+==================================
 
 Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
 
@@ -58,5 +58,5 @@ alfred-pinboard
 alfred-encode-decode-workflow
 -----------------------------
 
+Very handy to URL/HTML/Unicode encode/decode text.  
 [Repository](https://github.com/willfarrell/alfred-encode-decode-workflow)
-Very handy workflow to URL/HTML/Unicode encode/decode text.
