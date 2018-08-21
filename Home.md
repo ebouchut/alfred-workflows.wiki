@@ -3,6 +3,7 @@ List of Alfred Workflows I'm using
 
 Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
 
+
 alfred-switch-bluetooth
 -----------------------
 
@@ -10,6 +11,7 @@ alfred-switch-bluetooth
 [Download](https://github.com/uchida/alfred-switch-bluetooth)  
 I find this one very useful to pair my Airpods and other Bluetooth headphones.  
 Type `btdev⮐` to display to list the Bluetooth devices available, then choose the one to pair/unpair.  
+
 
 Alfred-Audio-Device
 -------------------
@@ -44,13 +46,13 @@ a link view the trailer on YouTube if it is available
 along with the name of the director, actors, and writer.
 
 
-Search Opera Bookmarks
+search-opera-bookmarks
 ----------------------
 
 [Download](http://www.packal.org/workflow/search-opera-bookmarks)
 
 
-Spotify Mini Player
+spotify-mini-player
 -------------------
 
 Search for songs, artists, playlists, play music in **Spotify** all within Alfred.
