@@ -51,7 +51,7 @@ Search Opera Bookmarks
 
 
 Spotify Mini Player
-===================
+-------------------
 
 Search for songs, artists, playlists, play music in **Spotify** all within Alfred.
 [Download](https://github.com/vdesabou/alfred-spotify-mini-player)
