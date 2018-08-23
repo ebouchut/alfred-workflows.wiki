@@ -77,6 +77,6 @@ Handy to generate a UUID unique over space and time.
 
 * `uuid ⮐`          output a new UUID (all **uppercase**) followed by a newline  
 * `uuid <Control>⮐` output a new UUID (all **lowercase**) followed by a newline  
-* `uuid <ALT>⮐`     output a new UUID **without newline**
+* `uuid <ALT>⮐`     output a new UUID (all **uppercase**) **without newline**
 
 [Download](https://github.com/eliasmaier/uuidgen.alfred)
