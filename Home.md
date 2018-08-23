@@ -29,7 +29,7 @@ GitHub Workflow for Alfred 3
 **Search through GitHub**  
 [Download](https://github.com/gharlan/alfred-github-workflow)  
 
-Type `gh github_username_here/` to list the repositories of a given user,  
+Type `gh github_username_here` to list the repositories of a given user,  
 next choose a repository then press `⮐` to open it in the browser.  
 Many other variants are available to view issues, pull requests, wiki, branches, files, and [many more...](https://github.com/gharlan/alfred-github-workflow#repo-commands)
 
