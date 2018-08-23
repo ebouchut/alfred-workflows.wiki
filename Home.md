@@ -69,3 +69,13 @@ alfred-encode-decode-workflow
 
 Very handy to URL/HTML/Unicode encode/decode text.  
 [Download](https://github.com/willfarrell/alfred-encode-decode-workflow)
+
+uuidgen.alfred
+--------------
+
+Handy to generate a UUID unique over space and time.  
+
+* `uuidgen ⮐`  output a new UUID **followed by a newline**  
+* `uuidgen <ALT>⮐` ouput a new UUID **without newline**
+
+[Download](https://github.com/eliasmaier/uuidgen.alfred)
