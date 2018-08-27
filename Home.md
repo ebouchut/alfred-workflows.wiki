@@ -61,7 +61,7 @@ Search for songs, artists, playlists, play music in **Spotify** all within Alfre
 alfred-pinboard
 ---------------
 
-** Add and search [Pinboard](https://pinboard.in) for bookmarks**  
+**Add and search [Pinboard](https://pinboard.in) for bookmarks**  
 
 Works with the main browsers (including Opera).
 [Download](https://github.com/jmjeong/alfred-extension/tree/master/alfred-pinboard)  
