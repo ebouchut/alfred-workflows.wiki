@@ -98,8 +98,7 @@ This one provides a fuzzy search over folders.
 
 * `fo ⮐`    lists the folders that match your search query.  
     * Choose a folder:
-
-*  `⮐`    *cd* to the chosen folder from the current `iTerm` tab
-* `Shift` + `⮐` *Open* the folder in an editor
-* `Alt`   + `⮐`  *Open* the README file in this folder in an editor
-* and other niceties
+    *  `⮐`    *cd* to the chosen folder from the current `iTerm` tab
+    * `Shift` + `⮐` *Open* the folder in an editor
+    * `Alt`   + `⮐`  *Open* the README file in this folder in an editor
+    * and other niceties
