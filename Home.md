@@ -94,7 +94,8 @@ Handy to generate a UUID unique over space and time.
 Folder Search 
 --------------
 
-This one provides a fuzzy search over folders.
+This one provides a fuzzy search over folders.  
+[Download](https://github.com/nikitavoloboev/small-workflows/tree/master/folder-search)
 
 * `fo ⮐`    lists the folders that match your search query.  
     * Choose a folder:
