@@ -90,3 +90,16 @@ Handy to generate a UUID unique over space and time.
 * `uuid <ALT>⮐`     output a new UUID (all **uppercase**) **without newline**
 
 [Download](https://github.com/eliasmaier/uuidgen.alfred)
+
+Folder Search 
+--------------
+
+This one provides a fuzzy search over folders.
+
+* `fo ⮐`    lists the folders that match your search query.  
+    * Choose a folder:
+
+*  `⮐`    *cd* to the chosen folder from the current `iTerm` tab
+* `Shift` + `⮐` *Open* the folder in an editor
+* `Alt`   + `⮐`  *Open* the README file in this folder in an editor
+* and other niceties
