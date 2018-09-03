@@ -97,7 +97,7 @@ Folder Search
 This one provides a fuzzy search over folders.  
 [Download](https://github.com/nikitavoloboev/small-workflows/tree/master/folder-search)
 
-* `fo ⮐`    lists the folders that match your search query.  
+* `fo partial_folder_name_here ⮐`    lists the folders that match your search query.  
     * Choose a folder:
     *  `⮐`    *cd* to the chosen folder from the current `iTerm` tab
     * `Shift` + `⮐` *Open* the folder in an editor
