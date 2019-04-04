@@ -103,3 +103,19 @@ This one provides a fuzzy search over folders.
     * `Shift` + `⮐` *Open* the folder in an editor
     * `Alt`   + `⮐`  *Open* the README file in this folder in an editor
     * and other niceties
+
+alfred-percent-change
+---------------------
+
+To quickly compute the percentage caculation.
+[Download](https://github.com/bradmontgomery/alfred-percent-change)
+
+| Type | Description | Example | Result |
+| ---  | ---         | ---     | ---    |
+| Percent Change (increase/decrease) | What is the percent change of 3 and 6? | `% 3 6` | `100%` |
+| Percentage Of | 3 is what percent of 100 | `% 3 of 100` | `3%` |
+| Percent Of | 5 percent of 100 is 5 | `% 5 percent of 100` (or `% 5% of 100`) | `5.0` | 
+| Percent Decrease | What is 2 percent from 100 | `% 100 - 2%` | `98.0` |
+| Percent Increase | What is 100 + 2% |  `% 100 + 2%` | `102` |
+| Original number before Percent Decrease | What number is 100 2 percent less than? | `% 100 is 2% lt` | `102.4` |
+| Original number before Percent Increase | What number is 100 2 percent more than? | `% 100 is 2% gt` | `98.0` |
