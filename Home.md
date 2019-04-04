@@ -107,7 +107,7 @@ This one provides a fuzzy search over folders.
 alfred-percent-change
 ---------------------
 
-To quickly compute the percentage caculation.
+To quickly compute the percentage caculation.  
 [Download](https://github.com/bradmontgomery/alfred-percent-change)
 
 | Type | Description | Example | Result |
