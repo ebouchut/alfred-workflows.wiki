@@ -119,3 +119,9 @@ To quickly compute the percentage caculation.
 | Percent Increase | What is 100 + 2% |  `% 100 + 2%` | `102` |
 | Original number before Percent Decrease | What number is 100 2 percent less than? | `% 100 is 2% lt` | `102.4` |
 | Original number before Percent Increase | What number is 100 2 percent more than? | `% 100 is 2% gt` | `98.0` |
+
+phone-number-cleaner
+--------------------
+
+Remove characters from phone number (spaces, dashes, parentheses) & copy number to clipboard
+[Download](http://www.packal.org/workflow/phone-number-cleaner)
