@@ -125,3 +125,12 @@ phone-number-cleaner
 
 Remove characters from phone number (spaces, dashes, parentheses) & copy number to clipboard.  
 [Download](http://www.packal.org/workflow/phone-number-cleaner)
+
+alfred-epoch-converter
+======================
+Convert from Epoch timestamp to (UTC or local) date back and forth, like so:
+
+* `ts 1558699740` 
+* `ts 2019-05-24 13:09:00` 
+
+[Download](https://github.com/snooze92/alfred-epoch-converter)
