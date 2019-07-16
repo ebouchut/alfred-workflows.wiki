@@ -138,12 +138,12 @@ Convert from Epoch timestamp to (UTC or local) date back and forth, like so:
 Change Case
 ===========
 Change the case of text on the clipboard to either:
-* UPPERCASE
-* lowercase
-* Titlecase (The initial letter of a word is capitalized)
-* CamelCase (each word's initial letter is capitalized)
-* snake_case (with an **underscore** in between words)
-* kebab-case (with a **dash sign** in between words)
+* `UPPERCASE`
+* `lowercase`
+* `Titlecase` (The initial letter of a word is capitalized)
+* `CamelCase` (each word's initial letter is capitalized)
+* `snake_case` (with an **underscore** in between words)
+* `kebab-case` (with a **dash sign** in between words)
 
 Use either of the following to trigger this workflow:
 * `case`
