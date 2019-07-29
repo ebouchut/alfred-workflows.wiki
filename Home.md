@@ -74,6 +74,11 @@ alfred-pinboard
 Works with the main browsers (including Opera).  
 [Download](https://github.com/jmjeong/alfred-extension/tree/master/alfred-pinboard)  
 
+alfred-pinboard-rs
+-------------------
+Add and search Pinboard for bookmarks (written in Rust).  
+[Download](https://github.com/spamwax/alfred-pinboard-rs)
+
 alfred-encode-decode-workflow
 -----------------------------
 
