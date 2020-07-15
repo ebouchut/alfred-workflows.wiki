@@ -162,6 +162,7 @@ alfred-pipe
 Pipe the clipboard to any shell command and copy its result (standard output) to the clipboard.
 
 `| sort` sorts the clipboard and copy the result to the clipboard
+
 [More...](https://github.com/isometry/alfred-pipe/blob/master/README.md)
 
 [Download](https://github.com/isometry/alfred-pipe/releases/latest)
