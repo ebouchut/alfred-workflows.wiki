@@ -128,7 +128,7 @@ To quickly compute the percentage caculation.
 phone-number-cleaner
 --------------------
 
-Remove characters from phone number (spaces, dashes, parentheses) & copy number to clipboard.  
+Remove characters from phone number (spaces, dashes, parentheses) and copy the cleaned number to clipboard.  
 [Download](http://www.packal.org/workflow/phone-number-cleaner)
 
 alfred-epoch-converter
