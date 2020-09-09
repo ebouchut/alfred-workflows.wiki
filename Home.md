@@ -166,3 +166,13 @@ Pipe the clipboard to any shell command and copy its result (standard output) to
 [More...](https://github.com/isometry/alfred-pipe/blob/master/README.md)
 
 [Download](https://github.com/isometry/alfred-pipe/releases/latest)
+
+
+alfred-bitwise-evaluator
+========================
+Evaluate bitwise expressions
+
+Example: `bitwise (1|2)<<6&~100^0b01
+[More...](https://github.com/vookimedlo/alfred-bitwise-evaluator#usage)
+
+[Download](https://github.com/vookimedlo/alfred-bitwise-evaluator/releases/latest)
