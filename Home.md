@@ -64,7 +64,7 @@ Mutify
 
 Mute Spotify Ads  
 [Download](https://www.alfredforum.com/topic/9000-mutify-—-automagically-mute-spotify-ads/)
-
+This one is a CPU hog!
 
 alfred-pinboard
 ---------------
@@ -177,3 +177,17 @@ Example: `bitwise (1|2)<<6&~100^0b01`
 [More...](https://github.com/vookimedlo/alfred-bitwise-evaluator#usage)
 
 [Download](https://github.com/vookimedlo/alfred-bitwise-evaluator/releases/latest)
+
+
+alfred-convert
+==============
+Convert between different units offline.
+
+Example: 
+
+- `conv 1 BTC EUR`
+- `conv 1 km mm`
+
+[More](https://github.com/deanishe/alfred-convert)
+
+[Download](https://github.com/deanishe/alfred-convert/releases)
