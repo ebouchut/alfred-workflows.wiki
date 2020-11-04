@@ -122,7 +122,7 @@ To quickly compute the percentage caculation.
 | ---  | ---         | ---     | ---    |
 | Percent Change (increase/decrease) | What is the percent change of 3 and 6? | `% 3 6` | `100%` |
 | Percentage Of | 3 is what percent of 100 | `% 3 of 100` | `3%` |
-| Percent Of | 5 percent of 100 is 5 | `% 5 percent of 100` (or `% 5% of 100`) | `5.0` | 
+| Percent Of | 5 percent of 100 is 5 | `% 5% of 100` | `5.0` | 
 | Percent Decrease | What is 2 percent from 100 | `% 100 - 2%` | `98.0` |
 | Percent Increase | What is 100 + 2% |  `% 100 + 2%` | `102` |
 | Original number before Percent Decrease | What number is 100 2 percent less than? | `% 100 is 2% lt` | `102.4` |
