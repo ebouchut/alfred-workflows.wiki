@@ -170,9 +170,13 @@ Pipe the clipboard to any shell command and copy its result (standard output) to
 
 alfred-bitwise-evaluator
 ========================
-Evaluate bitwise expressions
+Evaluate bitwise expressions and display the result in binary, octal, decimal, hexadecimal.
 
-Example: `bitwise (1|2)<<6&~100^0b01`
+Example:
+
+    bitwise (1|2)<<6&~100^0b01
+
+    bitwise 0xF42
 
 [More...](https://github.com/vookimedlo/alfred-bitwise-evaluator#usage)
 
