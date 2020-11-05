@@ -80,6 +80,7 @@ Works with the main browsers (including Opera).
 alfred-pinboard-rs
 -------------------
 Add and search Pinboard for bookmarks (written in Rust).  
+[More](https://github.com/spamwax/alfred-pinboard-rs/blob/master/README.md#usage-search-bookmarks)   
 [Download](https://github.com/spamwax/alfred-pinboard-rs)
 
 alfred-encode-decode-workflow
