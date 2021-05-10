@@ -156,7 +156,7 @@ Change the case of text on the clipboard to either:
 
 Use either of the following to trigger this workflow:
 * `case`
-* `tt``
+* `tt`
 * `transform`
 
 [Download](https://github.com/gillibrand/alfred-change-case)
