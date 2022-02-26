@@ -49,12 +49,6 @@ a link view the trailer on YouTube if it is available
 along with the name of the director, actors, and writer.
 
 
-search-opera-bookmarks
-----------------------
-
-[Download](http://www.packal.org/workflow/search-opera-bookmarks)
-
-
 spotify-mini-player
 -------------------
 
