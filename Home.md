@@ -56,13 +56,6 @@ Search for songs, artists, playlists, play music in **Spotify** all within Alfre
 [Download](https://github.com/vdesabou/alfred-spotify-mini-player)
 
 
-Mutify
-------
-
-Mute Spotify Ads  
-[Download](https://www.alfredforum.com/topic/9000-mutify-—-automagically-mute-spotify-ads/)
-This one is a CPU hog!
-
 alfred-pinboard
 ---------------
 
