@@ -180,7 +180,7 @@ Convert between different units offline.
 
 Example: 
 
-- `conv 1 BTC EUR`
+- `conv 1 USD EUR`
 - `conv 1 km mm`
 
 [More](https://github.com/deanishe/alfred-convert)
