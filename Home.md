@@ -176,7 +176,7 @@ Example:
 
 alfred-convert
 ==============
-Convert between different units offline.
+Convert between different units.
 
 Example: 
 
