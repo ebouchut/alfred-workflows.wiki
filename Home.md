@@ -4,11 +4,18 @@ My favorite Alfred Workflows
 Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
 
 
-alfred-switch-bluetooth
------------------------
+dente-azul
+----------
 
-**Switch a Bluetooth device**  
-[Download](https://github.com/uchida/alfred-switch-bluetooth)  
+- Show Bluetooth devices with `btd`
+- Toggle a Bluetooth device on or off
+- Toggle Bluetooth on/off with `btt`
+
+[Download](https://alfred.app/workflows/vitor/dente-azul/)  
+```shell
+brew install blueutil
+```
+
 I find this one very useful to pair my Airpods and other Bluetooth headphones.  
 Type `btdev⮐` to display to list the Bluetooth devices available, then choose the one to pair/unpair.  
 
