@@ -7,9 +7,9 @@ Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [
 dente-azul
 ----------
 
-- Show Bluetooth devices with `btd`
-- Toggle a Bluetooth device on or off
-- Toggle Bluetooth on/off with `btt`
+- `btd`: lists Bluetooth devices represented with a 🦷 (🔴 red when disabled, 🔵 blue when enabled) 
+  - `⮐` toggles (on/off) the selected Bluetooth device in the list
+- `btt`: toggles (on/off) the Bluetooth functionality on this Mac
 
 [Download](https://alfred.app/workflows/vitor/dente-azul/)  
 ```shell
