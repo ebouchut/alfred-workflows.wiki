@@ -1,7 +1,8 @@
 My favorite Alfred Workflows
 =============================
 
-Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.
+Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [Alfred](https://www.alfredapp.com/) on my **Mac**.  
+Alfred is a Mac app to launch apps, search the web and automate things with Workflows 
 
 
 dente-azul
