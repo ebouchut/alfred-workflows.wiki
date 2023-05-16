@@ -7,14 +7,17 @@ Here is a list of [workflows](https://www.alfredapp.com/workflows/) I use with [
 dente-azul
 ----------
 
-- `btd`: lists Bluetooth devices represented with a 🦷 (🔴 red when disabled, 🔵 blue when enabled) 
-  - `⮐` toggles (on/off) the selected Bluetooth device in the list
-- `btt`: toggles (on/off) the Bluetooth functionality on this Mac
+- [Download](https://alfred.app/workflows/vitor/dente-azul/)
+- Post-Install:
+  ```shell
+  brew install blueutil
+  ```
+- Usage:
+  - `btd`: lists Bluetooth devices represented with a 🦷 (🔴 red when disabled, 🔵 blue when enabled) 
+    - `⮐` toggles (on/off) the selected Bluetooth device in the list
+  - `btt`: toggles (on/off) the Bluetooth functionality on this Mac
 
-[Download](https://alfred.app/workflows/vitor/dente-azul/)  
-```shell
-brew install blueutil
-```
+[Read more](https://github.com/vitorgalvao/dente-azul-workflow/#readme)  
 
 I find this one very useful to pair my Airpods and other Bluetooth headphones.  
 Type `btdev⮐` to display to list the Bluetooth devices available, then choose the one to pair/unpair.  
@@ -30,14 +33,14 @@ then select the audio device to use in the list.
 [Read more..](http://michael.thegrebs.com/2013/01/18/alfred2-audio-device/)
 
 
-GitHub Workflow for Alfred 3
-----------------------------
+GitHub Workflow 
+----------------
 
 **Search through GitHub**  
 [Download](https://github.com/gharlan/alfred-github-workflow)  
 
 Type `gh github_username_here` to search for a Github user and list his/her repositories,  
-next choose a repository then press `⮐` to open it in the browser.  
+next, choose a repository then press `⮐` to open it in the browser.  
 Many other variants are available to view issues, pull requests, wiki, branches, files, and [many more...](https://github.com/gharlan/alfred-github-workflow#repo-commands)
 
 Example:
